@@ -26,6 +26,18 @@
 ||dizonawin777.com^
 ||bondeddarkenedswerve.com^
 ||*acidic-deal.com^
+||imgswipe.xyz^
+||goratu.site^
+||chestgoingpunch.com^
+||alexisjisoo.com^
+https://judol303.app/
+https://judol88.app/
+http://www.judol.com/
+https://situs-judol.com/
+https://linkjudol.id/
+https://aplikasijudol.id/about-us/
+https://judol.pro/
+https://awta.navotirax.com
+histats.com
 
-
-/(slot|togel|toto|gacor|bet|judi|hoki|cuan|bola|poker)(77|88|99|138|168|188|303|365|368|777|888|999)/
+/(slot|togel|toto|gacor|bet|judi|hoki|cuan|bola|poker|casino|hongkong777|bet77|kantorbola)(77|88|99|138|168|188|303|365|368|777|888|999)/

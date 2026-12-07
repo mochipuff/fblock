@@ -96,3 +96,4 @@
 ||sentry.io^
 ||datadoghq.com^
 ||bugsnag.com^
+||histats.com^
