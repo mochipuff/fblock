@@ -10,4 +10,5 @@
 ||frs2c.com^
 ||073m.com^
 ||bondeddarkenedswerve.com^
-||Histats.com^
+||histats.com^
+||boring-active.com

@@ -39,5 +39,8 @@
 ||judol.pro^
 ||navotirax.com^
 ||histats.com^
+||resmi-milo88.online^
+||super88-official.space^
+||yy123-1kp.kg778tz.com^
 
-/(slot|togel|toto|gacor|bet|judi|hoki|cuan|bola|poker|casino|hongkong777|bet77|kantorbola)(77|88|99|138|168|188|303|365|368|777|888|999)/
+/(slot|togel|toto|gacor|bet|judi|hoki|cuan|bola|poker|casino)(77|88|99|138|168|188|303|365|368|777|888|999)/
